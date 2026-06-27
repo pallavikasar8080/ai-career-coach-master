@@ -1,0 +1,14 @@
+{
+  "name": "ai-career-coach",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "concurrently -n server,client -c amber,teal \"cd server && bun run src/index.ts\" \"cd client && npx vite --host\"",
+    "build": "cd client && npm run build",
+    "start": "cd server && bun run src/index.ts",
+    "install:all": "cd server && bun install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
